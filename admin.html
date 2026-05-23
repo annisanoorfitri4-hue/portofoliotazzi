@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Editor — Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      .adminWrap {
+        max-width: var(--max);
+        margin: 0 auto;
+        padding: 22px 18px 64px;
+      }
+      .adminCard {
+        padding: 18px;
+        border-radius: calc(var(--radius) + 6px);
+        background: rgba(255, 255, 255, 0.78);
+        border: 1px solid rgba(11, 16, 32, 0.08);
+        box-shadow: var(--shadow);
+      }
+      .adminTop {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .adminTitle {
+        margin: 0;
+        font-size: 18px;
+        letter-spacing: -0.01em;
+      }
+      .adminDesc {
+        margin: 6px 0 0;
+        color: rgba(11, 16, 32, 0.7);
+        font-weight: 650;
+        line-height: 1.6;
+        max-width: 75ch;
+      }
+      .toolbar {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-end;
+      }
+      textarea {
+        width: 100%;
+        min-height: 56vh;
+        border-radius: var(--radius);
+        border: 1px solid rgba(11, 16, 32, 0.12);
+        background: rgba(255, 255, 255, 0.72);
+        padding: 14px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",
+          monospace;
+        font-size: 12.5px;
+        line-height: 1.55;
+        color: rgba(11, 16, 32, 0.92);
+        outline: none;
+      }
+      textarea:focus {
+        border-color: rgba(124, 58, 237, 0.35);
+        box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.12);
+      }
+      .hint {
+        margin: 10px 0 0;
+        color: rgba(11, 16, 32, 0.66);
+        font-weight: 650;
+        line-height: 1.6;
+      }
+      .status {
+        margin-top: 10px;
+        padding: 10px 12px;
+        border-radius: var(--radius-sm);
+        border: 1px solid rgba(11, 16, 32, 0.12);
+        background: rgba(255, 255, 255, 0.72);
+        color: rgba(11, 16, 32, 0.78);
+        font-weight: 750;
+        display: none;
+      }
+      .status.is-ok {
+        border-color: rgba(16, 185, 129, 0.22);
+        background: rgba(16, 185, 129, 0.08);
+      }
+      .status.is-bad {
+        border-color: rgba(239, 68, 68, 0.22);
+        background: rgba(239, 68, 68, 0.08);
+      }
+      .fileInput {
+        display: none;
+      }
+      .spacer {
+        height: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg">
+      <div class="bg__mesh"></div>
+      <div class="bg__noise" aria-hidden="true"></div>
+    </div>
+
+    <header class="topbar" id="top">
+      <div class="topbar__inner">
+        <a class="brand" href="./index.html" aria-label="Kembali ke website">
+          <span class="brand__dot"></span>
+          <span class="brand__text">Admin Editor</span>
+        </a>
+
+        <nav class="nav" aria-label="Navigasi admin">
+          <a class="nav__link nav__link--ghost" href="./index.html">Lihat Website</a>
+          <a class="nav__link" href="#editor">Editor JSON</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="adminWrap" id="editor">
+      <div class="adminCard">
+        <div class="adminTop">
+          <div>
+            <h1 class="adminTitle">Editor Konten</h1>
+            <p class="adminDesc">
+              Edit isi website dari sini. Konten akan disimpan di browser (localStorage). Kalau pindah device / browser,
+              kamu bisa <b>Export</b> lalu <b>Import</b>.
+            </p>
+          </div>
+
+          <div class="toolbar">
+            <button class="btn btn--soft btn--mini" id="btnLoadDefault" type="button">Load Default</button>
+            <button class="btn btn--soft btn--mini" id="btnLoadSaved" type="button">Load Tersimpan</button>
+            <button class="btn btn--primary btn--mini" id="btnSave" type="button">Simpan</button>
+            <button class="btn btn--soft btn--mini" id="btnExport" type="button">Export</button>
+            <button class="btn btn--soft btn--mini" id="btnImport" type="button">Import</button>
+            <button class="btn btn--soft btn--mini" id="btnReset" type="button">Reset ke Default</button>
+            <input class="fileInput" id="fileImport" type="file" accept="application/json" />
+          </div>
+        </div>
+
+        <div class="spacer"></div>
+        <textarea id="jsonEditor" spellcheck="false"></textarea>
+
+        <p class="hint">
+          Tips: yang paling sering diubah: <code>site.authorName</code>, <code>site.authorId</code>,
+          <code>sections.utama</code>, <code>sections.kelompok</code>, <code>sections.kontak</code>.
+        </p>
+        <div class="status" id="status"></div>
+      </div>
+    </main>
+
+    <script type="module" src="./admin.js"></script>
+  </body>
+</html>
+

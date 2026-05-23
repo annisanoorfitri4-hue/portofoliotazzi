@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <title>Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg">
+      <div class="bg__mesh"></div>
+      <div class="bg__noise" aria-hidden="true"></div>
+    </div>
+
+    <header class="topbar" id="top">
+      <div class="topbar__inner">
+        <a class="brand" href="#top" aria-label="Kembali ke atas">
+          <span class="brand__dot"></span>
+          <span class="brand__text" id="brandText">Portofolio</span>
+        </a>
+
+        <nav class="nav" aria-label="Navigasi utama">
+          <a class="nav__link is-active" href="#utama" data-section="utama">Web Blog Utama</a>
+          <a class="nav__link" href="#kelompok" data-section="kelompok">Tugas Kelompok</a>
+          <a class="nav__link nav__link--ghost" href="#kontak" data-section="kontak">Kontak</a>
+          <a class="nav__link nav__link--ghost" href="./admin.html">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero reveal" id="hero">
+        <div class="hero__left">
+          <p class="hero__badge" id="heroBadge">—</p>
+          <h1 class="hero__title" id="heroTitle">—</h1>
+          <p class="hero__subtitle" id="heroSubtitle">—</p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#utama" id="primaryCta">Mulai</a>
+            <a class="btn btn--soft" href="#kelompok" id="secondaryCta">Lihat tugas</a>
+          </div>
+
+          <dl class="meta" id="metaList" aria-label="Informasi ringkas">
+            <!-- diisi via JS -->
+          </dl>
+        </div>
+
+        <div class="hero__right" aria-hidden="true">
+          <div class="orb orb--a"></div>
+          <div class="orb orb--b"></div>
+          <div class="orb orb--c"></div>
+          <div class="heroCard">
+            <div class="heroCard__top">
+              <span class="pill">Highlights</span>
+              <span class="pill pill--muted">2026</span>
+            </div>
+            <p class="heroCard__text" id="heroCardText">
+              ——
+            </p>
+            <div class="heroCard__bar">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="utama" aria-label="Web Blog Utama">
+        <div class="section__head reveal">
+          <h2 class="section__title" id="utamaTitle">Web Blog Utama</h2>
+          <p class="section__desc" id="utamaDesc">—</p>
+        </div>
+        <div class="section__body" id="utamaBody">
+          <!-- diisi via JS -->
+        </div>
+      </section>
+
+      <section class="section section--alt" id="kelompok" aria-label="Tugas Kelompok">
+        <div class="section__head reveal">
+          <h2 class="section__title" id="kelompokTitle">Tugas Kelompok</h2>
+          <p class="section__desc" id="kelompokDesc">—</p>
+        </div>
+        <div class="section__body" id="kelompokBody">
+          <!-- diisi via JS -->
+        </div>
+      </section>
+
+      <section class="section" id="kontak" aria-label="Kontak">
+        <div class="section__head reveal">
+          <h2 class="section__title" id="kontakTitle">Kontak</h2>
+          <p class="section__desc" id="kontakDesc">—</p>
+        </div>
+        <div class="contact reveal">
+          <div class="contact__card">
+            <p class="contact__lead" id="kontakLead">—</p>
+            <div class="contact__grid" id="kontakGrid">
+              <!-- diisi via JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <p class="footer__text" id="footerText">—</p>
+        <a class="footer__top" href="#top">Kembali ke atas</a>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

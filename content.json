@@ -1,0 +1,140 @@
+{
+  "site": {
+    "brand": "Portofolio Individu",
+    "title": "Portofolio Individu — Web Blog",
+    "badge": "Portofolio • Etika Budaya & Media Digital",
+    "authorName": "Nama Kamu",
+    "authorId": "NIM • 2400XXXX",
+    "subtitle": "Web ini adalah “papan cerita” yang merangkum perjalanan belajar: dari rasa penasaran, latihan analisis, sampai karya kolaboratif. Silakan ubah kontennya sesuka hati—anggap ini template yang bisa tumbuh bareng kamu.",
+    "heroCardText": "Catatan kecil: tugas terbaik itu bukan yang paling tebal, tapi yang paling jujur prosesnya. Di sini aku menyimpan jejak berpikir, bukan hanya hasil akhir.",
+    "meta": [
+      { "label": "Semester", "value": "Genap 2025/2026" },
+      { "label": "Fokus", "value": "Etika • Budaya • Digital" },
+      { "label": "Format", "value": "Portofolio + Blog" }
+    ],
+    "ctaPrimary": { "label": "Mulai dari sini", "href": "#utama" },
+    "ctaSecondary": { "label": "Lihat tugas kelompok", "href": "#kelompok" },
+    "footer": "Dibuat dengan cinta dan rasa ingin tahu. Silakan modifikasi desain & konten sesukamu."
+  },
+  "sections": {
+    "utama": {
+      "title": "Web Blog Utama",
+      "description": "Empat potongan cerita—profil, konteks mata kuliah, pembahasan materi, dan relevansi tugas—disusun seperti pameran mini: singkat, tajam, dan enak dibaca.",
+      "blocks": [
+        {
+          "type": "split",
+          "kicker": "Profil Penulis",
+          "title": "Halo, aku “peneliti dadakan” di dunia yang serba cepat",
+          "text": "Aku suka mengamati hal-hal kecil yang sering luput: cara kita berdebat di komentar, tren yang tiba-tiba viral, sampai kebiasaan ‘menghakimi’ tanpa konteks. Di mata kuliah ini, aku belajar mengubah pengamatan itu jadi analisis—bukan gosip.",
+          "actions": [
+            { "label": "Kenalan lebih dekat", "href": "#kontak", "style": "primary" },
+            { "label": "Lihat highlight", "href": "#utama", "style": "soft" }
+          ],
+          "mediaPreset": "aurora-pink"
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "kicker": "Tentang Mata Kuliah",
+          "title": "Etika budaya itu bukan teori kaku—ia kompas saat kita online",
+          "text": "Aku mempelajari bagaimana nilai, norma, dan budaya bekerja di ruang digital. Bukan untuk mencari siapa yang salah, tapi untuk memahami: apa yang terjadi, siapa yang terdampak, dan bagaimana kita bisa lebih bertanggung jawab.",
+          "actions": [
+            { "label": "Ringkasan materi", "href": "#materi", "style": "primary" }
+          ],
+          "mediaPreset": "mist-lilac"
+        },
+        {
+          "type": "split",
+          "kicker": "Pembahasan Materi",
+          "title": "Dari “sekadar tahu” menjadi “paham sebab-akibat”",
+          "text": "Aku merangkum materi lewat lensa yang dekat dengan kehidupan: hoaks, bias algoritma, budaya cancel, etika AI, dan privasi. Targetnya sederhana: setiap konsep harus bisa menjawab pertanyaan “jadi, dampaknya ke manusia apa?”",
+          "actions": [
+            { "label": "Buka daftar materi", "href": "#materi", "style": "primary" }
+          ],
+          "mediaPreset": "grain-mint"
+        },
+        {
+          "type": "split",
+          "flip": true,
+          "kicker": "Relevansi Tugas",
+          "title": "Tugas ini menguji cara berpikir, bukan sekadar format",
+          "text": "Di sini aku menghubungkan tugas dengan capaian pembelajaran: mengidentifikasi dilema etis, menganalisis konteks budaya, dan menyusun argumentasi yang empatik. Aku ingin tulisanku terasa manusia—tegas, tapi tidak kejam.",
+          "actions": [
+            { "label": "Lihat tugas kelompok", "href": "#kelompok", "style": "primary" },
+            { "label": "Kontak", "href": "#kontak", "style": "soft" }
+          ],
+          "mediaPreset": "aurora-cyan"
+        },
+        {
+          "type": "cards",
+          "anchor": "materi",
+          "title": "Materi favorit (versi ringkas, tapi nendang)",
+          "items": [
+            {
+              "icon": "🧭",
+              "title": "Etika sebagai kompas",
+              "text": "Bukan soal “boleh/tidak”, tapi soal konsekuensi dan tanggung jawab."
+            },
+            {
+              "icon": "🧠",
+              "title": "Bias & algoritma",
+              "text": "Apa yang terlihat ‘netral’ sering punya jejak nilai—tinggal kita mau membaca atau tidak."
+            },
+            {
+              "icon": "🔒",
+              "title": "Privasi & jejak digital",
+              "text": "Sekali diunggah, cerita punya kemungkinan hidup lebih lama dari niat awalnya."
+            }
+          ]
+        }
+      ]
+    },
+    "kelompok": {
+      "title": "Tugas Kelompok",
+      "description": "Bagian ini seperti logbook: apa yang kami buat, mengapa kami memilihnya, dan apa pelajaran yang paling terasa setelah selesai.",
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Deliverables (yang kami kerjakan)",
+          "items": [
+            {
+              "title": "Studi kasus: etika di ruang komentar",
+              "text": "Kami memilih satu isu yang ramai (tanpa menyudutkan individu) lalu memetakan aktor, konteks budaya, dan dampak. Fokusnya: bagaimana membuat diskusi tetap manusiawi.",
+              "tags": ["Analisis", "Empati", "Diskusi sehat"]
+            },
+            {
+              "title": "Poster / infografik edukasi",
+              "text": "Kami merangkum poin utama jadi visual yang mudah dibagikan. Tujuannya: meningkatkan literasi, bukan mempermalukan.",
+              "tags": ["Visual", "Edukasi", "Ringkas"]
+            },
+            {
+              "title": "Refleksi kelompok: apa yang berubah?",
+              "text": "Kami menulis refleksi singkat: bias yang kami temukan, keputusan yang kami revisi, dan ‘pelajaran yang ingin kami bawa’ setelah mata kuliah ini.",
+              "tags": ["Refleksi", "Proses", "Kolaborasi"]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "title": "Peran tim (contoh pembagian tugas)",
+          "items": [
+            { "icon": "🧩", "title": "Koordinator", "text": "Menjaga arah dan tempo kerja, menyatukan potongan jadi satu narasi." },
+            { "icon": "🔎", "title": "Riset & sumber", "text": "Mencari referensi, memastikan argumen punya pijakan, bukan asumsi." },
+            { "icon": "🎨", "title": "Desain", "text": "Mengubah konsep jadi visual yang jelas, ramah, dan tidak menggurui." }
+          ]
+        }
+      ]
+    },
+    "kontak": {
+      "title": "Kontak",
+      "description": "Kalau kamu mau mengganti seluruh tema jadi “lebih formal” atau “lebih playful”, bilang saja—strukturnya sudah siap.",
+      "lead": "Aku terbuka untuk kolaborasi, diskusi ide, atau sekadar bertukar catatan. Pilih cara kontak yang paling nyaman:",
+      "items": [
+        { "label": "Email", "value": "nama.kamu@email.com", "href": "mailto:nama.kamu@email.com" },
+        { "label": "Instagram", "value": "@namakamu", "href": "https://instagram.com/" },
+        { "label": "LinkedIn", "value": "Nama Kamu", "href": "https://www.linkedin.com/" }
+      ]
+    }
+  }
+}
+
